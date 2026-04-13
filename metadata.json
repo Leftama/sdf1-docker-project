@@ -1,0 +1,6 @@
+{
+  "name": "SDF-1 Docker Project",
+  "description": "An interactive educational platform for DevOps recruits, themed around Robotech: The Macross Saga, teaching containerization and Docker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
